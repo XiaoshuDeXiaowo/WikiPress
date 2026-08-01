@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="WikiPress">
+  <rect width="960" height="540" fill="#eef3ef"/>
+  <path d="M0 90h960M0 180h960M0 270h960M0 360h960M0 450h960M160 0v540M320 0v540M480 0v540M640 0v540M800 0v540" stroke="#d9e4dc" stroke-width="2"/>
+  <rect x="368" y="158" width="224" height="224" rx="42" fill="#3e7a4c"/>
+  <text x="480" y="318" fill="white" font-family="Georgia,serif" font-size="170" font-weight="700" text-anchor="middle">W</text>
+</svg>
